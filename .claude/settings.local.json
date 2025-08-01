@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./volume_controller_debug:*)",
+      "Bash(make:*)",
+      "Bash(./volume_controller reset)",
+      "Bash(swift check_volume.swift:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": []
+  }
+}
